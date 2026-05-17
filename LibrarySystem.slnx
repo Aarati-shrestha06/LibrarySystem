@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LibrarySystem.Business/LibrarySystem.Business.csproj" />
+  <Project Path="LibrarySystem.Repository/LibrarySystem.Repository.csproj" />
+  <Project Path="LibrarySystem.Shared/LibrarySystem.Shared.csproj" />
+  <Project Path="LibrarySystem/LibrarySystem.csproj" />
+</Solution>
